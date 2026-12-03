@@ -63,13 +63,13 @@ As a Director of a platform services team, I went hands-on on several occasions 
   
 
 ## Current Project
-Inspiration to develop the [Value Stream Simulator](https://github.com/bvett/value-stream-simulator) came from separate experiences in helping teams comply with senior-level mandates, such as code coverage minimums, continuous delivery, and cloud adoption. These taught me:
+Inspiration to develop [DeliveryLens](https://github.com/bvett/delivery-lens) came from separate experiences in helping teams comply with senior-level mandates, such as code coverage minimums, continuous delivery, and cloud adoption. These taught me:
 
 * Mandates (and hidden costs) can be avoided when the _paved road_ is also the path of least resistance.
 * Unit test coverage can be gamed and is not an indicator of production stability.  
 * A CD toolchain doesn't address the bottleneck affecting a project with a monthly release cadence.
 
-The Value Stream Simulator aims to express how changes to the development ecosystem (practices, tooling, resourcing) affects delivered value by enabling data-driven comparisons between the cost of changing and the expected return.
+DeliveryLens aims to express how changes to the development ecosystem (practices, tooling, resourcing) affects delivered value by enabling data-driven comparisons between the cost of changing and the expected return.
 
 
 

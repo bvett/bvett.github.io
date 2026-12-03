@@ -13,7 +13,7 @@ A lot has been written over the past 10+ years about continuous delivery, with d
 
 A [previous post](/articles/value-of-value) introduced the idea of using value and loss as a way to measure the effectiveness of software delivery.  In this article, we'll apply this to deployment frequency.
 
-Using the [Value Stream Simulator](https://github.com/bvett/value-stream-simulator), we can put together a simulation that compares the net loss across team sizes (1, 3, 5, and 10) and deployment intervals (t=0, 1, 7, 14, and 30):
+Using [DeliveryLens](https://github.com/bvett/delivery-lens), we can put together a simulation that compares the net loss across team sizes (1, 3, 5, and 10) and deployment intervals (t=0, 1, 7, 14, and 30):
 
 ![Baseline](/images/002/baseline-no-annotations.png)
 
