@@ -43,21 +43,22 @@ Organizations, especially larger ones, have their own concerns:
 * **Shareholders and Customers**: They expect results, and have little sympathy for internal inefficiencies.
 
 ## Intractable != Impossible
-Throughout my career I've been solving problems that arise when the needs of developers and organizations are in conflict.  Experience includes complementary perspectives:
+Throughout my career I've been solving problems that arise when the needs of developers and organizations are in conflict.  This includes:
+* Hands-on DevOps engineer.
 * Developing [paved roads](https://thenewstack.io/paved-roads-golden-paths-guardrails-and-railroads/).
 * Technical evangelism of paved roads.
-* Leader of teams who struggled with bumpy pavement.
+* Leader of development teams who struggled to navigate paved roads while maintaining delivery.
 
 Every situation is different, and my approach adapts accordingly while maintaining two common themes:
 
 ### Culture of Collaboration
-When organizations become siloed and things are going wrong, defensive walls can emerge with fingers pointing from above the parapet.  When the fingers are aligned towards me or my team, it's a prime opportunity to build trust through transparency and engagement.  When a team is struggling to provide a needed dependency, engage to build understanding and explore ways to help unblock.
+When organizations become siloed and things are going wrong, defensive walls can emerge with fingers pointing from above the parapet.  When my view is filled with fingertips, it's an opportunity to build trust through transparency and engagement.  When another team is struggling to provide a needed dependency, it's a chance to engage to build understanding and explore ways to help unblock.
 
 ### Code and Self-Service > Slide Decks and Spreadsheets
-I encourage my team to communicate using prototypes and scripts, and to adopt or develop tools that reduce toil.
+I encourage those around me to communicate using prototypes and scripts, and to adopt or develop tools that reduce toil.
 
-As a Director of a platform services team, I went hands-on on several occasions alongside my senior-level duties:
-* Built a solution that freed my managers from reporting toil.
+As a Director of a platform services team, I went hands-on in several occasions alongside my senior-level duties:
+* Built a solution that freed my engineering leads from reporting toil.
 * Prototyped a platform control plane.  
 * When my team inherited a project with a challenged history of stability, I got involved to help diagnose the root causes of intra-day outages.
   

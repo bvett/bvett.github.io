@@ -39,7 +39,7 @@ TTM and loss are related, and similar results could be achieved by using [_lead 
 
 ### Example
 
-Value can be visualized using DeliveryLens](https://github.com/bvett/delivery-lens):
+Value can be visualized using [DeliveryLens](https://github.com/bvett/delivery-lens):
 
 This simple example demonstrates a single developer working on 30 tasks (features), each with the same initial value and no depreciation:
 
